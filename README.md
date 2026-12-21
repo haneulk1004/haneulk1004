@@ -8,7 +8,7 @@
 
 ## 대표 프로젝트
 
-| 프로젝트 | 무엇을 해결하나요? | 바로 보기 |
+| 프로젝트 | 간략한 설명 | 바로 보기 |
 | --- | --- | --- |
 | [기획·개발 데이터 대조](https://github.com/haneulk1004/qa-data-compare) | 양식이 다른 기획·개발 데이터를 같은 단위로 바꿔 누락·중복·값 차이를 찾습니다. 표기만 다른 값은 정상으로 보고, 환산 기준이 없는 항목은 확인 필요로 남깁니다. | [실행하기](https://haneulk1004.github.io/qa-data-compare/) |
 | [게임 리뷰 QA 분석](https://github.com/haneulk1004/Research-game-qa-tool) | CSV 리뷰를 밸런스·과금·버그·UI/UX·콘텐츠·재미·그래픽으로 나누고, 불만이 많은 영역부터 확인할 체크리스트 초안을 만듭니다. | [실행하기](https://haneulk1004.github.io/Research-game-qa-tool/) |
